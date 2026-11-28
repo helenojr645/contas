@@ -575,8 +575,8 @@
       window._demo = { marcas: {}, snapshot: {
         geradoEm: new Date().toISOString(), robo: { ultimaLeitura: new Date(Date.now() - 14 * 6e4).toISOString(), leitorOk: true, avisos: [] },
         contas: [
-          { id: 'd1', fonte: 'enel', categoria: 'consumo', nome: 'Conta de luz (Enel)', valor: 84.3, vencimento: dd(0), codigo: '836200000008843000481018060013552918002655060735', tipoCodigo: 'linha', como: 'Código de barras ou app Enel.', conferencia: 'ENEL (convênio de concessionária)' },
-          { id: 'd2', fonte: 'aluguel', categoria: 'moradia', nome: 'Aluguel + IPTU', valor: 2950, vencimento: dd(1), codigo: '34191090080353623028156896180009616410000295000', tipoCodigo: 'linha', como: 'Pague pelo app do banco com o código.', conferencia: 'Banco 341 · Imobiliária Exemplo LTDA' },
+          { id: 'd1', fonte: 'enel', categoria: 'consumo', nome: 'Conta de luz (Enel)', valor: 84.3, vencimento: dd(0), codigo: '123456789012345678901234567890123456789012345678', tipoCodigo: 'linha', como: 'Código de barras ou app Enel.', conferencia: 'ENEL (convênio de concessionária)' },
+          { id: 'd2', fonte: 'aluguel', categoria: 'moradia', nome: 'Aluguel + IPTU', valor: 2950, vencimento: dd(1), codigo: '12345678901234567890123456789012345678901234567', tipoCodigo: 'linha', como: 'Pague pelo app do banco com o código.', conferencia: 'Banco 341 · Imobiliária Exemplo LTDA' },
           { id: 'd3', fonte: 'claro', categoria: 'consumo', nome: 'Internet (Claro)', valor: 99.9, vencimento: dd(-4), codigo: '00020101021126580014br.gov.bcb.pix0136exemplo-exemplo5204000053039865405' + '99.905802BR5909Claro S/A6009SAO PAULO6304ABCD', tipoCodigo: 'pix', como: 'Pix copia e cola.', conferencia: 'Recebedor: Claro S/A' },
           { id: 'd4', fonte: 'xp', categoria: 'cartao', nome: 'Cartão XP', valor: 640.12, minimo: 96.02, vencimento: dd(-35), como: 'app XP › Cartões › Pagar fatura.' },
           { id: 'd5', fonte: 'nubank', categoria: 'cartao', nome: 'Cartão Nubank', valor: null, vencimento: dd(5), como: 'app Nubank › Pagar fatura.' },
